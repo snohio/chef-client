@@ -25,9 +25,4 @@ ruby_block 'migrate Chef Infra Server' do
   end
 end
 
-ruby_block 'remove migrate-node tag' do
-  block do
-    node.tags.delete('migrate-node')
-    node.save
-  end
-end
+untag('migrate-node')

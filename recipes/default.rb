@@ -52,7 +52,7 @@ end
 include_recipe 'chef-client::datestamp'
 
 if tagged?('migrate-node')
-  include_recipe "chef-client::migrate-node"
+  include_recipe 'chef-client::migrate-node'
 end
 
 if tagged?('final')
