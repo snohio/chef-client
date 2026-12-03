@@ -2,6 +2,11 @@
 
 This file is used to list changes made in each version of the chef-client cookbook.
 
+## 1.10.2
+
+* Added the `migrate-node` recipe, triggered by the `migrate-node` tag, to update `chef_server_url` in Linux and Windows client configuration.
+* Added `chef.migrate_node.old_server_url` and `chef.migrate_node.new_server_url` attributes; replace their example defaults with the migration URLs.
+
 ## 1.10.1
 
 * Updated InSpec to support Hab based packaging
