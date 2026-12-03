@@ -12,6 +12,11 @@ default['chef_client_updater']['license_id'] = 'your-license-id'
 
 default['chef']['client']['version'] = '18.11.11'
 default['chef']['client']['interval'] = '5'
+
+# Only used for migrations with the migrate-node tag
+# default['chef']['migrate_node']['old_server_url'] = 'https://old-chef-server.example.com/organizations/myorg'
+# default['chef']['migrate_node']['new_server_url'] = 'https://new-chef-server.example.com/organizations/myorg'
+
 default['chef_client_updater']['channel'] = 'stable'
 default['chef_client_updater']['version'] = 'latest'
 
